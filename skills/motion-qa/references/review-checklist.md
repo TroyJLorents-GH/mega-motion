@@ -58,6 +58,8 @@ Mark each line **measured pass, measured fail, critic judgment, needs human evid
 ## Accessibility
 - [ ] `prefers-reduced-motion: reduce` variant exists, conveys the same information and affordances (task-based parity check, including switching the preference mid-session)
 - [ ] Autoplay content over five seconds beside other content has pause/stop/hide (WCAG 2.2.2 A)
+- [ ] Auto-advancing carousels, tabs and tickers count as autoplay however short each slide is (the five seconds is the whole run, not the interval): a visible pause or stop control reachable by keyboard; advancing also stops while the pointer or focus is inside; a manual choice stops it rather than restarting the timer; nothing auto-advances under reduced motion
+- [ ] Split text keeps one readable string: every heading or label split into word or character spans exposes its full text exactly once to assistive technology (`aria-label` on a heading with the split spans `aria-hidden`, or an `aria-hidden` animated copy beside a visually hidden copy); links and emphasis inside it survive (failure mode 27)
 - [ ] Keyboard-only path through every animated interactive element
 - [ ] Works with sound off
 

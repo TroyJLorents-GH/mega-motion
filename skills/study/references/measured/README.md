@@ -17,3 +17,4 @@ Sources: synthesised from three model reviews (Fable 5.1, GPT-6 ASTRA, Gemini 4 
 ## Measured entries
 
 - `landonorris.md`: landonorris.com, measured 2026-11-09 (brand-mark thresholds, highlight wipes, CSS-sticky scrub, 1:1 horizontal gallery). Built into `skills/signature-site`.
+- `aiautomationsociety.md`: aiautomationsociety.ai, studied 2026-11-18 from shipped code and stills, **not timed at runtime** (one `render(y)` engine, near-viewport gating, sticky stacked cards, per-character heading reveal, centre paragraph spotlight, Lenis lerp 0.14). Built into `skills/scroll-story/references/render-engine-and-patterns.md`, `skills/signature-site/references/typed-heading-reveal.md` and two checks in `skills/motion-qa`.

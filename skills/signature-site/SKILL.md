@@ -32,6 +32,8 @@ Rules that come with it:
 5. Reduced motion is part of the design, not an afterthought (the reference ignores it entirely; do better): the brand threshold becomes a 200 ms fade, no smooth scroll, no scrubbed travel or parallax, wipes show the final state, the 3D hero becomes a still with the painted layer visible.
 6. The mark mask must read as the brand at 30 px and at full screen: a simple, heavy, closed shape. Test it before building around it.
 
+No colour block to wipe with (a calm, dark, photographic brand)? `references/typed-heading-reveal.md` is the one alternative heading gesture: a per-character reveal (opacity, 6 px blur, 4 px rise; 22 ms stagger capped at 1.4 s; no blur on phones), read from `../study/references/measured/aiautomationsociety.md`. Use it instead of the wipe, never beside it, and only with its accessibility fix: the heading keeps one full readable string for screen readers.
+
 ## Start from the template
 
 ```
