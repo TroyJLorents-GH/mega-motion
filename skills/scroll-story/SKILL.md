@@ -44,5 +44,6 @@ Defaults: `../../shared/defaults.md`. Failure modes: `../../shared/failure-modes
 - `references/pin-stability.md`: layout shift, iOS address bar, refresh
 - `references/ios-safari.md`: iOS Safari bug table with workarounds and a device test matrix
 - `references/example-product-page.md`: worked example: pinned 3D product page
+- `references/render-engine-and-patterns.md`: one `render(y)` for every scroll effect (read all, then write all, with a test hook), near-viewport gating, sticky stacked cards, the centre paragraph spotlight, Lenis lerp 0.1 against 0.14; from `../study/references/measured/aiautomationsociety.md`
 - `../../shared/native-apis.md`: CSS scroll-driven animations and View Transitions support
 - `../../shared/gsap-plugin-map.md`: which GSAP plugin does which job
